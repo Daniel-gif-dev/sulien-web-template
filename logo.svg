@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="Brand Emblem">
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="#0B1B32" stroke="#D4A843" stroke-width="2"/>
+  <path d="M13 35V20L24 11L35 20V35" stroke="#FAF9F6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 35V25H29V35" stroke="#D4A843" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="10" y1="35" x2="38" y2="35" stroke="#D4A843" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
+
